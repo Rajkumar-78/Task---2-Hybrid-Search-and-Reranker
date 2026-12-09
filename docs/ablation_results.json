@@ -1,0 +1,44 @@
+[
+  {
+    "config": "1. Vector only",
+    "hit5": 1.0,
+    "hit1": 0.9,
+    "mrr": 0.925,
+    "latency_ms": 12.097640000865795,
+    "misses": []
+  },
+  {
+    "config": "2. Hybrid (vector+BM25 RRF)",
+    "hit5": 0.9,
+    "hit1": 0.4,
+    "mrr": 0.5700000000000001,
+    "latency_ms": 12.909190000209492,
+    "misses": [
+      "A6"
+    ]
+  },
+  {
+    "config": "3. Vector + reranker",
+    "hit5": 1.0,
+    "hit1": 1.0,
+    "mrr": 1.0,
+    "latency_ms": 712.5574599966058,
+    "misses": []
+  },
+  {
+    "config": "4. Hybrid + reranker",
+    "hit5": 1.0,
+    "hit1": 1.0,
+    "mrr": 1.0,
+    "latency_ms": 740.1913799985778,
+    "misses": []
+  },
+  {
+    "config": "5. (bonus) Hybrid + reranker + query rewrite",
+    "hit5": 1.0,
+    "hit1": 1.0,
+    "mrr": 1.0,
+    "latency_ms": 720.2422999980627,
+    "misses": []
+  }
+]
